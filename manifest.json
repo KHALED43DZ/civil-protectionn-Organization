@@ -1,6 +1,6 @@
 {
-  "name": "كودجا — توزيع المهام",
-  "short_name": "كودجا",
+  "name": "توزيع المهام",
+  "short_name": "توزيع المهام",
   "description": "نظام إدارة مهام فصائل الحماية المدنية",
   "start_url": "./index.html",
   "display": "standalone",
